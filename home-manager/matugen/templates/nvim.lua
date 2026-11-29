@@ -249,4 +249,6 @@ vim.api.nvim_create_autocmd("ColorScheme", {
     callback = M.apply,
 })
 
+pcall(require, "config.opacity")
+
 return M

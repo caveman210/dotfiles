@@ -34,3 +34,5 @@ set completion-bg "{{colors.surface_container.default.hex}}"
 set completion-fg "{{colors.on_surface.default.hex}}"
 set completion-highlight-bg "{{colors.surface_container_high.default.hex}}"
 set completion-highlight-fg "{{colors.primary.default.hex}}"
+
+include opacity

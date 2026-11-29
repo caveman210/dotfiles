@@ -3,16 +3,16 @@ local M = {}
 
 function M.apply()
     local hl = vim.api.nvim_set_hl
-    local bg = "#121415"
-    local fg = "#e3e2e4"
-    local dim = "#c2c7cd"
-    local nontext = "#8c9197"
-    local special = "#a8cbe5"
-    local float_border = "#42474c"
-    local sel = "#292a2c"
+    local bg = "#1a1112"
+    local fg = "#f0dede"
+    local dim = "#d7c1c2"
+    local nontext = "#9f8c8d"
+    local special = "#ffb2b7"
+    local float_border = "#524344"
+    local sel = "#312828"
     local error = "#ffb4ab"
-    local warning = "#eebd8f"
-    local success = "#bbc8d3"
+    local warning = "#e7c08e"
+    local success = "#e6bdbe"
 
     vim.o.termguicolors = true
 
@@ -108,12 +108,12 @@ function M.apply()
     -- Icons (devicons, snacks picker, completion menus).
     hl(0, "DevIconDefault", { fg = special })
     hl(0, "DevIconBlue", { fg = special })
-    hl(0, "DevIconCyan", { fg = "#bbc8d3" })
+    hl(0, "DevIconCyan", { fg = "#e6bdbe" })
     hl(0, "DevIconGreen", { fg = success })
     hl(0, "DevIconYellow", { fg = warning })
-    hl(0, "DevIconOrange", { fg = "#eebd8f" })
+    hl(0, "DevIconOrange", { fg = "#e7c08e" })
     hl(0, "DevIconRed", { fg = error })
-    hl(0, "DevIconPurple", { fg = "#53758c" })
+    hl(0, "DevIconPurple", { fg = "#723339" })
     hl(0, "DevIconGrey", { fg = dim })
 
     hl(0, "SnacksPickerIcon", { fg = special })
@@ -145,11 +145,11 @@ function M.apply()
     -- mini.nvim families.
     hl(0, "MiniIconsAzure", { fg = special })
     hl(0, "MiniIconsBlue", { fg = special })
-    hl(0, "MiniIconsCyan", { fg = "#bbc8d3" })
+    hl(0, "MiniIconsCyan", { fg = "#e6bdbe" })
     hl(0, "MiniIconsGreen", { fg = success })
     hl(0, "MiniIconsGrey", { fg = dim })
     hl(0, "MiniIconsOrange", { fg = warning })
-    hl(0, "MiniIconsPurple", { fg = "#53758c" })
+    hl(0, "MiniIconsPurple", { fg = "#723339" })
     hl(0, "MiniIconsRed", { fg = error })
     hl(0, "MiniIconsYellow", { fg = warning })
 
@@ -225,22 +225,22 @@ function M.apply()
     hl(0, "MiniJump2dSpot", { fg = special, bold = true })
 
     -- Terminal palette so :terminal matches the shell.
-    vim.g.terminal_color_0 = "#1e2021"
+    vim.g.terminal_color_0 = "#271d1e"
     vim.g.terminal_color_1 = error
     vim.g.terminal_color_2 = success
     vim.g.terminal_color_3 = warning
     vim.g.terminal_color_4 = special
-    vim.g.terminal_color_5 = "#906941"
-    vim.g.terminal_color_6 = "#3c4852"
+    vim.g.terminal_color_5 = "#5c421a"
+    vim.g.terminal_color_6 = "#5c3f41"
     vim.g.terminal_color_7 = fg
-    vim.g.terminal_color_8 = "#8c9197"
+    vim.g.terminal_color_8 = "#9f8c8d"
     vim.g.terminal_color_9 = error
     vim.g.terminal_color_10 = success
     vim.g.terminal_color_11 = warning
     vim.g.terminal_color_12 = special
-    vim.g.terminal_color_13 = "#906941"
-    vim.g.terminal_color_14 = "#3c4852"
-    vim.g.terminal_color_15 = "#e3e2e4"
+    vim.g.terminal_color_13 = "#5c421a"
+    vim.g.terminal_color_14 = "#5c3f41"
+    vim.g.terminal_color_15 = "#f0dede"
 end
 
 M.apply()
@@ -248,5 +248,7 @@ M.apply()
 vim.api.nvim_create_autocmd("ColorScheme", {
     callback = M.apply,
 })
+
+pcall(require, "config.opacity")
 
 return M

@@ -1,0 +1,1 @@
+/home/caveman/.config/home-manager/themes/ink/empty

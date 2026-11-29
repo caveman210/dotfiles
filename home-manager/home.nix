@@ -120,6 +120,10 @@
     meson
     ninja
     openssl
+    android-studio
+    cmake
+    openjdk
+    pkg-config
 
     # Programming languages and package managers
     python3
@@ -148,6 +152,11 @@
   };
 
   home.file = {
+    ".local/bin/opacity-mode" = {
+      source = ./scripts/opacity-mode;
+      executable = true;
+      force = true;
+    };
     "Pictures/Wallpapers" = {
       source = ./assets/walls;
       force = true;

@@ -68,6 +68,11 @@
 
       # Reload cava if running
       pkill -USR1 cava 2>/dev/null || true
+
+      # Preserve opaque mode across theme switches
+      if [[ -x "$HOME/.local/bin/opacity-mode" ]] && [[ "$("$HOME/.local/bin/opacity-mode" status)" == "opaque" ]]; then
+        "$HOME/.local/bin/opacity-mode" opaque >/dev/null || true
+      fi
     '';
   };
 

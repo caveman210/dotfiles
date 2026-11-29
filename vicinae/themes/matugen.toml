@@ -7,25 +7,25 @@ description = "Wallpaper-generated theme"
 variant = "dark"
 
 [colors.core]
-background = "#121415"
-foreground = "#e3e2e4"
-secondary_background = "#1e2021"
-border = "#42474c"
-accent = "#a8cbe5"
+background = "#1a1112"
+foreground = "#f0dede"
+secondary_background = "#271d1e"
+border = "#524344"
+accent = "#ffb2b7"
 
 [colors.accents]
-blue = "#a8cbe5"
-green = "#bbc8d3"
-magenta = "#eebd8f"
-orange = "#eebd8f"
-purple = "#53758c"
+blue = "#ffb2b7"
+green = "#e6bdbe"
+magenta = "#e7c08e"
+orange = "#e7c08e"
+purple = "#723339"
 red = "#ffb4ab"
-yellow = "#906941"
-cyan = "#3c4852"
+yellow = "#5c421a"
+cyan = "#5c3f41"
 
 [colors.list.item.selection]
-background = "#292a2c"
-secondary_background = "#333537"
+background = "#312828"
+secondary_background = "#3d3233"
 
 [colors.grid.item]
-background = "#292a2c"
+background = "#312828"

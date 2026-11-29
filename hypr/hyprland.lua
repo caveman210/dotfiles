@@ -325,3 +325,5 @@ hl.window_rule({
 	match = { class = "org.gnome.World.Secrets" },
 	no_focus = true,
 })
+
+pcall(require, "opacity")
