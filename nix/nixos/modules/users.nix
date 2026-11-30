@@ -40,11 +40,11 @@
 
       # Development tools and build systems
       gnumake
-      fuse-overlayfs
+      # fuse-overlayfs
       passt
       podman-compose
       libarchive
-      android-tools
+      # android-tools
       file
 
       # Shell customization

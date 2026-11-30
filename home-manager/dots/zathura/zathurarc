@@ -1,0 +1,37 @@
+# --- SOLID BLACK BACKGROUND ---
+set default-bg "#000000"
+set statusbar-bg "#0a0a0a"
+
+# --- STARTUP STATE (Mode 1: Opaque White Page) ---
+set recolor true
+set recolor-lightcolor "#ffffff"
+set recolor-darkcolor "#1a1a1a"
+
+# --- THE TOGGLE BINDINGS (Runtime Configuration Changes) ---
+# Pressing 't' inputs internal commands to instantly make the page transparent
+map t feedkeys ":set recolor-lightcolor rgba(0,0,0,0)<Return>:set recolor-darkcolor rgba(255,255,255,1)<Return>"
+
+# Pressing 'T' (Shift+t) inputs internal commands to snap it back to solid white
+map T feedkeys ":set recolor-lightcolor \#ffffff<Return>:set recolor-darkcolor \#1a1a1a<Return>"
+
+# --- UI CHROME / OVERLAYS (Matugen Theme) ---
+set statusbar-fg "#f0dede"
+set inputbar-bg "#312828"
+set inputbar-fg "#f0dede"
+
+set notification-bg "#312828"
+set notification-fg "#f0dede"
+set notification-error-bg "#93000a"
+set notification-error-fg "#ffdad6"
+set notification-warning-bg "#5c421a"
+set notification-warning-fg "#ffddb4"
+
+set highlight-color "#5c3f41"
+set highlight-active-color "#723339"
+
+set completion-bg "#271d1e"
+set completion-fg "#f0dede"
+set completion-highlight-bg "#312828"
+set completion-highlight-fg "#ffb2b7"
+
+include opacity

@@ -1,4 +1,0 @@
-[submodule "/home/caveman/.config/quickshell"]
-	path = /home/caveman/.config/quickshell
-	url = git@github.com:caveman210/Quickshell-bar.git
-	branch = Luci-Revamped

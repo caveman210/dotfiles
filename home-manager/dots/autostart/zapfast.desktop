@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=ZapFast
+Exec=/home/caveman/Downloads/zapfast-0.21.0-x86_64.AppImage --start-hidden
+Icon=zapfast
+Terminal=false
+X-GNOME-Autostart-enabled=true
