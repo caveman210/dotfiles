@@ -95,6 +95,8 @@ hl.config({
 		kb_layout = "us",
 		numlock_by_default = true,
 		follow_mouse = 1,
+		accel_profile = adaptive,
+		sensitivity = 0.2,
 
 		touchpad = {
 			natural_scroll = true,
@@ -313,6 +315,24 @@ hl.window_rule({
 	name = "obsidian",
 	match = { class = "md.obsidian.Obsidian" },
 	opacity = 0.95,
+})
+
+hl.window_rule({
+	name = "codex-desktop",
+	match = { class = "(?i)^codex-desktop$" },
+	opacity = 0.85,
+})
+
+hl.window_rule({
+	name = "lm-studio",
+	match = { class = "(?i)^(lm studio|lm-studio)$" },
+	opacity = 0.83,
+})
+
+hl.window_rule({
+	name = "zapfast",
+	match = { class = "(?i)^(zapfast|ZapFast)" },
+	opacity = 0.85,
 })
 
 hl.window_rule({

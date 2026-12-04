@@ -10,8 +10,8 @@
     qemu-utils
     virglrenderer
 
-    # e2fsprogs
-    # dosfstools
-    # mtools
+    e2fsprogs
+    dosfstools
+    mtools
   ];
 }

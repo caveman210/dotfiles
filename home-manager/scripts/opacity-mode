@@ -27,10 +27,10 @@ def toggle_niri(opaque: bool):
             lambda m: f"opacity 1.0 // @opacity-orig:{m.group(1)}" if float(m.group(1)) < 1.0 else m.group(0),
             txt,
         )
-        txt = re.sub(r"\bblur\s+true\b", "blur false", txt)
+        txt = re.sub(r"\bblur\s+true\b(?!\s*//\s*@blur-orig)", "blur false // @blur-orig:true", txt)
     else:
         txt = re.sub(r"opacity\s+1\.0\s*//\s*@opacity-orig:([0-9.]+)", r"opacity \1", txt)
-        txt = re.sub(r"\bblur\s+false\b", "blur true", txt)
+        txt = re.sub(r"\bblur\s+false\s*//\s*@blur-orig:true", "blur true", txt)
     p.write_text(txt)
 
 def link_overrides(opaque: bool):

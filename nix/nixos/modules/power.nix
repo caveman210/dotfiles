@@ -54,12 +54,12 @@
 
       # --- PCIe, Storage, USB & Radio Power Saving ---
       PCIE_ASPM_ON_AC = "default";
-      PCIE_ASPM_ON_BAT = "powersupersave";
-      PCIE_ASPM_ON_SAV = "powersupersave";
+      PCIE_ASPM_ON_BAT = "default";
+      PCIE_ASPM_ON_SAV = "default";
 
       RUNTIME_PM_ON_AC = "on";
-      RUNTIME_PM_ON_BAT = "auto";
-      RUNTIME_PM_ON_SAV = "auto";
+      RUNTIME_PM_ON_BAT = "on";
+      RUNTIME_PM_ON_SAV = "on";
 
       WIFI_PWR_ON_AC = "off";
       WIFI_PWR_ON_BAT = "on";

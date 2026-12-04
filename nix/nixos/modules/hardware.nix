@@ -1,4 +1,4 @@
-{...}: {
+{ pkgs, ...}: {
   hardware = {
     graphics = {
       enable = true;
@@ -7,7 +7,7 @@
 
     amdgpu = {
       initrd.enable = true;
-      # zluda.enable = true;
+      zluda.enable = true;
     };
 
     bluetooth = {
@@ -17,4 +17,9 @@
   };
 
   services.xserver.videoDrivers = ["amdgpu"];
+
+  environment.systemPackages = with pkgs; [
+    btop
+    amdtop
+  ];
 }

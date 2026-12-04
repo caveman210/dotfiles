@@ -7,10 +7,8 @@
       source = ../dots/hypr/hyprland.lua;
       force = true;
     };
-    "hypr/hyprlock.conf" = {
-      source = ../dots/hypr/hyprlock.conf;
-      force = true;
-    };
+    "hypr/hyprlock.conf".source =
+      config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/.config/home-manager/dots/hypr/hyprlock.conf";
     "hypr/scripts/hyprlock-media.sh" = {
       source = ../dots/hypr/scripts/hyprlock-media.sh;
       executable = true;

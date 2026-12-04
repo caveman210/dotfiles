@@ -46,12 +46,15 @@ in {
       ClearOnShutdown = {
         CookiesAndStorage = true;
         Exceptions = [
+          "https://web.stremio.com"
           "https://github.com"
           "https://web.whatsapp.com"
           "https://google.com"
           "https://chatgpt.com"
           "https://claude.ai"
           "https://claude.com"
+          "https://youtube.com"
+          "https://music.youtube.com"
         ];
       };
       DisableAppUpdate = false;

@@ -379,9 +379,20 @@ window-rule {
 }
 
 window-rule {
+    // This app-id regular expression will work for both:
+    // - host Firefox (app-id is "firefox")
+    // - Flatpak Firefox (app-id is "org.mozilla.firefox")
+    match app-id=r#"SimpMusic$"# title="^SimpMusic -Mini Player$"
+    exclude app-id=r#"SimpMusic$"#
+    default-floating-position x=20 y=20 relative-to="top-right"
+    open-floating true
+    opacity 1.0
+}
+
+window-rule {
     match app-id=r#"zen-beta$"# title="^Picture-in-Picture$"
     background-effect {
-        blur true
+        blur false
         xray true
     }
 }
@@ -401,7 +412,7 @@ window-rule {
     opacity 0.7
     // You can still keep the background blur effect!
     background-effect {
-        blur true
+        blur false
         // Helps blend colors smoothly and deepens the dark aesthetic
         noise 0.11
      }
@@ -749,6 +760,30 @@ window-rule {
     opacity 0.95
     background-effect {
         noise 0.375
+    }
+}
+
+window-rule {
+    match app-id=r"(?i)^codex-desktop$"
+    opacity 0.87
+    background-effect {
+        blur false
+    }
+}
+
+window-rule {
+    match app-id=r"(?i)^(lm studio|lm-studio)$"
+    opacity 0.85
+    background-effect {
+        blur false
+    }
+}
+
+window-rule {
+    match app-id=r"(?i)zapfast"
+    opacity 0.90
+    background-effect {
+        blur false
     }
 }
 

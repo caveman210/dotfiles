@@ -8,7 +8,7 @@
     hostName = "nixpad";
     wireless.enable = true;
     networkmanager.enable = true;
-    firewall.checkReversePath = false;
+    # firewall.checkReversePath = false;
   };
 
   # Open ports in the firewall.

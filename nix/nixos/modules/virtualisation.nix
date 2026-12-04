@@ -1,7 +1,7 @@
 {pkgs, ...}: {
   virtualisation = {
     containers = {
-      enable = true;
+      enable = false;
       registries.settings = {
         "unqualified-search-registries" = ["docker.io"];
       };
@@ -13,8 +13,8 @@
     };
 
     podman = {
-      enable = true;
-      dockerCompat = true;
+      enable = false;
+      dockerCompat = false;
     };
 
     libvirtd = {

@@ -7,7 +7,6 @@
 }: {
   home.packages = with pkgs; [
     # System monitoring and hardware control
-    btop
     brightnessctl
     wireplumber
 
@@ -38,8 +37,6 @@
     feh
     nautilus
     hyprlock
-    geoclue2
-    geobug
 
     # Web browsers
     chromium
@@ -64,9 +61,7 @@
     meson
     ninja
     openssl
-    android-studio
     cmake
-    openjdk
     pkg-config
 
     # Languages and package managers

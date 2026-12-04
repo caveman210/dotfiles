@@ -12,13 +12,14 @@
     ./modules/i18n.nix
     ./modules/network.nix
     ./modules/niri.nix
-    ./modules/hypr.nix
+    # ./modules/hypr.nix
     ./modules/nix.nix
     # ./modules/packettracer.nix
     ./modules/power.nix
     ./modules/programs.nix
     ./modules/services.nix
     ./modules/users.nix
+    ./modules/smartd.nix
     ./modules/virtualisation.nix
     # ./modules/qemu.nix
     # ./modules/qylock.nix
